@@ -20,6 +20,10 @@ Startomgång 21 november 2026. Ordinarie rapporter publiceras på fredagar kl. 1
 | 2026-11-21 (repo-koppling) | [Forskning ↔ befintliga JAR-NILS-spår](2026-11-21-repo-crosswalk.md) |
 | 2026-11-27 | [Veckorapport – selektiv evidens och små agenter](2026-11-27.md) |
 
+## Tematiska forskningsprogram
+
+- [JAR-NILS Workspace PLASMA-OS – JN-POS-R0](PLASMA-OS/README.md): framtida AI-drivet arbets- och operativsystemslager ovanpå Linux med Rust-motor. Separat forskningsprogram, inte veckorapport eller implementationsmandat.
+
 ## Filformat
 
 Spara varje körning i `Research/YYYY-MM-DD.md` (datum i svensk tid). Varje rapport bör innehålla:
