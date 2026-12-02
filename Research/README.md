@@ -22,6 +22,7 @@ Startomgång 21 november 2026. Ordinarie rapporter publiceras på fredagar kl. 1
 
 ## Tematiska forskningsprogram
 
+- [PI — modellager och verktygsharness](PI/README.md): Pi 1.7.0 som harness och `pi-ai` som fristående modellager, med krav på att ENIGMA Core behåller kontext- och behörighetsägandet. Verifierad verktygskedja (`NATIVE_CHAIN_OBSERVED`); inget är aktiverat i produktion.
 - [JAR-NILS Workspace PLASMA-OS – JN-POS-R0](PLASMA-OS/README.md): framtida AI-drivet arbets- och operativsystemslager ovanpå Linux med Rust-motor. Separat forskningsprogram, inte veckorapport eller implementationsmandat.
 
 ## Filformat

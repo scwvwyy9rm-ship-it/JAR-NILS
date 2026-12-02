@@ -1,0 +1,84 @@
+{
+  "probe": "DEEPAI-DIRECT-003 Pi RPC tool bridge",
+  "at": "2026-12-02T16:03:26Z",
+  "command": [
+    "pi",
+    "--mode",
+    "rpc",
+    "--no-session",
+    "--provider",
+    "ollama",
+    "--model",
+    "qwen3.5:9b",
+    "--no-builtin-tools",
+    "--tools",
+    "hermes_echo",
+    "--extension",
+    "$WORKSPACE/tests/pi-bridge-extension.ts"
+  ],
+  "provider": "ollama",
+  "model": "qwen3.5:9b",
+  "pi_version": "1.7.0",
+  "chain": {
+    "structured_tool_call_observed": true,
+    "external_executor_invocations": [
+      {
+        "toolCallId": "call_y2ea7bri",
+        "name": "hermes_echo",
+        "arguments": {
+          "text": "PING-FROM-PI"
+        },
+        "verdict": "executed",
+        "result": "HERMES-EXECUTED::PING-FROM-PI"
+      }
+    ],
+    "tool_result_returned_to_harness": true,
+    "result_used_in_final_answer": true,
+    "agent_settled": true
+  },
+  "timeline": [
+    {
+      "type": "tool_execution_start",
+      "toolCallId": "call_y2ea7bri",
+      "toolName": "hermes_echo",
+      "args": {
+        "text": "PING-FROM-PI"
+      }
+    },
+    {
+      "type": "tool_execution_end",
+      "toolCallId": "call_y2ea7bri",
+      "toolName": "hermes_echo",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "HERMES-EXECUTED::PING-FROM-PI"
+          }
+        ],
+        "details": {
+          "executedBy": "hermes",
+          "toolCallId": "call_y2ea7bri"
+        }
+      },
+      "isError": false
+    },
+    {
+      "type": "agent_end"
+    },
+    {
+      "type": "agent_settled"
+    }
+  ],
+  "final_text": "HERMES-EXECUTED::PING-FROM-PI",
+  "stdout_line_count": 115,
+  "stdout_head": [
+    "{\"id\":\"p1\",\"type\":\"response\",\"command\":\"prompt\",\"success\":true,\"data\":{\"disposition\":\"started\"}}",
+    "{\"type\":\"agent_start\"}",
+    "{\"type\":\"turn_start\"}"
+  ],
+  "stderr_tail": [],
+  "verdict": "NATIVE_CHAIN_OBSERVED",
+  "cost": "0 Theos / 0 kr (local Ollama model, no DeepAI call)",
+  "_sanitized": "Absoluta vandringsvagar ersatta med $WORKSPACE/$HOME. Inga tokens eller nycklar ingar."
+}
