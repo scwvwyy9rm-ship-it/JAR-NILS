@@ -29,6 +29,8 @@ Startomgång 21 november 2026. Ordinarie rapporter publiceras på fredagar kl. 1
 
 - [JAR-NILS Desktop Roadmap](Desktop/README.md): samlad utvecklingslinje för Native Desktop, Retro Desktop och PLASMA-OS, med separat forskningsbrief. M1 först; inget implementationsmandat.
 
+- [JAR-NILS HABITAT — Bio-Inspired Autonomous Intelligence](HABITAT/README.md): sammanhållande framtidsvision för ENC, digitalt hem, biologisk inspiration, Lean, 5S, OP, homeostas och Kaizen. Forskningsplan; M1 först.
+
 ## Filformat
 
 Spara varje körning i `Research/YYYY-MM-DD.md` (datum i svensk tid). Varje rapport bör innehålla:
