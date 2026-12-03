@@ -27,6 +27,8 @@ Startomgång 21 november 2026. Ordinarie rapporter publiceras på fredagar kl. 1
 
 - [JAR-NILS Academy](Academy/README.md): utbildnings- och kunskapsbank med egna kursanteckningar, forskningskopplingar och experimentförslag. Separat från veckorapporterna och utan implementationsmandat.
 
+- [JAR-NILS Desktop Roadmap](Desktop/README.md): samlad utvecklingslinje för Native Desktop, Retro Desktop och PLASMA-OS, med separat forskningsbrief. M1 först; inget implementationsmandat.
+
 ## Filformat
 
 Spara varje körning i `Research/YYYY-MM-DD.md` (datum i svensk tid). Varje rapport bör innehålla:
