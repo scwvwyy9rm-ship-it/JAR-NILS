@@ -21,6 +21,7 @@ Startomgång 21 november 2026. Ordinarie rapporter publiceras på fredagar kl. 1
 | 2026-11-27 | [Veckorapport – selektiv evidens och små agenter](2026-11-27.md) |
 | 2026-12-11 | [Veckorapport – evidensurval, verktygsselektion och KV-precision](2026-12-11.md) |
 | 2026-12-18 | [Veckorapport – minnesmedveten lokal inferens](2026-12-18.md) |
+| 2026-12-25 | [Veckorapport – komprimering och lokala agentbenchmark](2026-12-25.md) |
 
 ## Tematiska forskningsprogram
 
